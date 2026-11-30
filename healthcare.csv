@@ -1,0 +1,81 @@
+year,metric,unit,value,note,source
+2022,Unique patients,patients,1110039.0,Patients seen in the municipal system; utilization is not a health outcome.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Unique patients,patients,1204174.0,Patients seen in the municipal system; utilization is not a health outcome.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Unique patients,patients,1210437.0,Patients seen in the municipal system; utilization is not a health outcome.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Unique patients,patients,1191776.0,Patients seen in the municipal system; utilization is not a health outcome.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Unique patients,patients,1170529.0,Patients seen in the municipal system; utilization is not a health outcome.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Primary care patients,patients,413908.0,Unique primary care patients seen in the prior 12 months.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Primary care patients,patients,427337.0,Unique primary care patients seen in the prior 12 months.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Primary care patients,patients,442736.0,Unique primary care patients seen in the prior 12 months.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Primary care patients,patients,459441.0,Unique primary care patients seen in the prior 12 months.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Primary care patients,patients,461593.0,Unique primary care patients seen in the prior 12 months.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Uninsured patients served,patients,391810.0,Changes may reflect insurance access or care-seeking; not the citywide uninsured rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Uninsured patients served,patients,219943.0,Changes may reflect insurance access or care-seeking; not the citywide uninsured rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Uninsured patients served,patients,249785.0,Changes may reflect insurance access or care-seeking; not the citywide uninsured rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Uninsured patients served,patients,231368.0,Changes may reflect insurance access or care-seeking; not the citywide uninsured rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Uninsured patients served,patients,215554.0,Changes may reflect insurance access or care-seeking; not the citywide uninsured rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,NYC Care enrollment,patients,113178.0,Enrollment in the access program; not an insurance rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,NYC Care enrollment,patients,119234.0,Enrollment in the access program; not an insurance rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,NYC Care enrollment,patients,143503.0,Enrollment in the access program; not an insurance rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,NYC Care enrollment,patients,140222.0,Enrollment in the access program; not an insurance rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,NYC Care enrollment,patients,123124.0,Enrollment in the access program; not an insurance rate.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Telehealth visits,visits,684066.0,Visit volume alone does not establish access or quality.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Telehealth visits,visits,608204.0,Visit volume alone does not establish access or quality.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Telehealth visits,visits,541518.0,Visit volume alone does not establish access or quality.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Telehealth visits,visits,448174.0,Visit volume alone does not establish access or quality.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Telehealth visits,visits,399678.0,Visit volume alone does not establish access or quality.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Adult medicine appointment availability,days,12.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Adult medicine appointment availability,days,12.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Adult medicine appointment availability,days,20.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Adult medicine appointment availability,days,13.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Adult medicine appointment availability,days,9.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Pediatric appointment availability,days,12.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Pediatric appointment availability,days,13.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Pediatric appointment availability,days,23.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Pediatric appointment availability,days,17.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Pediatric appointment availability,days,13.0,Calendar days to the third next available new appointment.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Behavioral health follow-up,%,48.1,Follow-up kept within 30 days after behavioral health discharge.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Behavioral health follow-up,%,54.0,Follow-up kept within 30 days after behavioral health discharge.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Behavioral health follow-up,%,62.0,Follow-up kept within 30 days after behavioral health discharge.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Behavioral health follow-up,%,65.0,Follow-up kept within 30 days after behavioral health discharge.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Behavioral health follow-up,%,65.7,Follow-up kept within 30 days after behavioral health discharge.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Prenatal depression screening,%,,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Prenatal depression screening,%,,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Prenatal depression screening,%,86.4,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Prenatal depression screening,%,92.7,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Prenatal depression screening,%,93.3,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Postpartum depression screening,%,,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Postpartum depression screening,%,,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Postpartum depression screening,%,77.2,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Postpartum depression screening,%,79.1,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Postpartum depression screening,%,82.3,Share of eligible patients screened; FY22–23 unavailable.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,HIV patients retained in care,%,82.1,Annual retention in care.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,HIV patients retained in care,%,84.5,Annual retention in care.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,HIV patients retained in care,%,87.3,Annual retention in care.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,HIV patients retained in care,%,87.4,Annual retention in care.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,HIV patients retained in care,%,87.9,Annual retention in care.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Emergency patients leaving without being seen,%,5.2,Share of adult emergency department patients leaving before being seen; not a waiting-time measure.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Emergency patients leaving without being seen,%,5.0,Share of adult emergency department patients leaving before being seen; not a waiting-time measure.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Emergency patients leaving without being seen,%,5.1,Share of adult emergency department patients leaving before being seen; not a waiting-time measure.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Emergency patients leaving without being seen,%,3.7,Share of adult emergency department patients leaving before being seen; not a waiting-time measure.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Emergency patients leaving without being seen,%,3.3,Share of adult emergency department patients leaving before being seen; not a waiting-time measure.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Uninsured patients enrolled in insurance or financial assistance,%,88.0,Share of uninsured patients enrolled in insurance or financial assistance; not citywide coverage.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Uninsured patients enrolled in insurance or financial assistance,%,79.0,Share of uninsured patients enrolled in insurance or financial assistance; not citywide coverage.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Uninsured patients enrolled in insurance or financial assistance,%,73.0,Share of uninsured patients enrolled in insurance or financial assistance; not citywide coverage.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Uninsured patients enrolled in insurance or financial assistance,%,83.0,Share of uninsured patients enrolled in insurance or financial assistance; not citywide coverage.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Uninsured patients enrolled in insurance or financial assistance,%,86.0,Share of uninsured patients enrolled in insurance or financial assistance; not citywide coverage.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Outpatient satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Outpatient satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Outpatient satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Outpatient satisfaction,%,88.0,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Outpatient satisfaction,%,88.4,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Inpatient satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Inpatient satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Inpatient satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Inpatient satisfaction,%,65.5,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Inpatient satisfaction,%,65.6,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2022,Post-acute care satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2023,Post-acute care satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2024,Post-acute care satisfaction,%,,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2025,Post-acute care satisfaction,%,68.5,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
+2026,Post-acute care satisfaction,%,72.3,Reported patient satisfaction; only FY25 and FY26 transcribed.,https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/hhc.pdf
